@@ -1,0 +1,2 @@
+# Machine-Learning-Classification-and-Comparative-Performance-Analysis
+This project applies machine learning and data analysis techniques using a structured dataset. The methodology includes data preprocessing, exploratory data analysis, feature selection, normalization of variables, dataset partitioning into training and testing sets, and the implementation of classification algorithms for comparative evaluation.
